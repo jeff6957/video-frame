@@ -1,0 +1,31 @@
+/* 固定视频帧显示区域 */
+.frame-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 10;
+}
+
+#img {
+  width: 100%;
+  object-fit: cover;
+}
+
+#video{
+    width: 100%;
+}
+
+
+/* 滚动控制区域 */
+.scroll-controller {
+  width: 100%;
+  /* 高度将在JavaScript中动态设置 */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
